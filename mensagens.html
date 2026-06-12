@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- mensagens.html — Mensagens românticas -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensagens ♥ Dia dos Namorados</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Filtros de categoria */
+    .filtros {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 28px 0;
+    }
+    .btn-filtro {
+      padding: 8px 20px;
+      border-radius: 50px;
+      border: 1.5px solid var(--borda);
+      background: transparent;
+      color: var(--texto-leve);
+      font-size: .84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .25s;
+      font-family: var(--corpo);
+    }
+    .btn-filtro:hover, .btn-filtro.ativo {
+      background: var(--rosa);
+      border-color: var(--rosa);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="container">
+      <nav class="cabecalho-inner">
+        <a href="index.html" class="logo" aria-label="Início">
+          <span class="logo-coracao">♥</span>
+          Amor Eterno
+        </a>
+        <button class="hamburguer" id="hamburguer" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html"     class="menu-link">Início</a></li>
+          <li><a href="historia.html"  class="menu-link">História</a></li>
+          <li><a href="mensagens.html" class="menu-link ativo">Mensagens</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- BANNER INTERNO -->
+  <section class="banner-interno">
+    <div class="container">
+      <p class="label-secao" style="color:rgba(255,255,255,.6);">Palavras do coração</p>
+      <h1>Mensagens românticas</h1>
+      <p>Clique em qualquer mensagem para copiar e enviar para quem você ama</p>
+    </div>
+  </section>
+
+
+  <!-- MENSAGENS -->
+  <section class="secao secao-fundo">
+    <div class="container">
+
+      <!-- Filtros por categoria -->
+      <div class="filtros" id="filtros">
+        <button class="btn-filtro ativo" data-filtro="todos">Todas</button>
+        <button class="btn-filtro" data-filtro="romanticas">Românticas</button>
+        <button class="btn-filtro" data-filtro="poeticas">Poéticas</button>
+        <button class="btn-filtro" data-filtro="doces">Doces</button>
+      </div>
+
+      <!-- Grade de cards — CSS Grid, 2 colunas -->
+      <div class="grade-mensagens" id="grade">
+
+        <!-- Card destaque (ocupa linha inteira) -->
+        <article class="card-msg destaque revelar" data-cat="romanticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Se eu pudesse escolher uma vida de novo, eu te escolheria em
+            todas elas. Você não é só quem eu amo — você é o motivo pelo
+            qual acredito que o amor existe.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Romântica</span>
+            <button class="btn btn-pequeno" style="background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.3);">
+              Copiar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card-msg revelar" data-cat="poeticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Você é o poema que eu nunca soube escrever, a música que
+            sempre quis ouvir e o lar que nunca soube que precisava.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Poética</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card-msg revelar" data-cat="doces">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Do seu sorriso de manhã ao seu abraço à noite, cada momento
+            ao seu lado é o mais doce presente que a vida poderia me dar.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Doce</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card-msg revelar" data-cat="romanticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Não preciso de estrelas enquanto tenho os seus olhos para me
+            iluminar. Você é a luz que transforma qualquer dia comum em
+            especial.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Romântica</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card-msg revelar" data-cat="poeticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Há um poema em cada coisa que você faz — no jeito que ri, no
+            jeito que fala, no jeito que simplesmente existe e me faz
+            feliz só de estar perto.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Poética</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card-msg revelar" data-cat="doces">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Se o amor tem cheiro, tem o seu perfume. Se tem cor, tem o
+            brilho dos seus olhos. Se tem som, tem a sua voz me chamando
+            pelo nome.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Doce</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="card-msg revelar" data-cat="romanticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Antes de você, eu não sabia o que era ter alguém que me
+            entendesse sem precisar explicar. Você é meu silêncio favorito
+            e minha conversa preferida.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Romântica</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="card-msg revelar" data-cat="poeticas">
+          <span class="card-msg-aspas">"</span>
+          <p class="card-msg-texto">
+            Te amar é como respirar — não escolho, não controlo,
+            simplesmente acontece. E quando você está perto, eu
+            respiro melhor.
+          </p>
+          <div class="card-msg-rodape">
+            <span class="card-msg-autor">Poética</span>
+            <button class="btn btn-pequeno">Copiar</button>
+          </div>
+        </article>
+
+      </div>
+      <!-- /grade -->
+
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container revelar">
+      <h2>Declare o seu amor hoje</h2>
+      <p>
+        Não espere por uma ocasião especial. Cada dia ao lado de quem
+        você ama já é especial o suficiente.
+      </p>
+      <a href="#grade" class="btn btn-cheio">Escolher uma mensagem</a>
+    </div>
+  </section>
+
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <div>
+          <div class="rodape-marca">♥ Amor Eterno</div>
+          <p class="rodape-desc">
+            Um site feito com carinho para celebrar o Dia dos Namorados.
+            Trabalho final — Engenharia de Software, 1º semestre.
+          </p>
+        </div>
+        <div class="rodape-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="mensagens.html">Mensagens</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4>Sobre</h4>
+          <ul>
+            <li><span>Eng. de Software – 1º sem.</span></li>
+            <li><span>Imagens: Unsplash.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-baixo">
+        <span>© 2024 Amor Eterno · Feito com ♥</span>
+        <span>12 de Junho</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notificação de "copiado" -->
+  <div class="toast" id="toast">♥ Mensagem copiada!</div>
+
+
+  <script>
+    // Cabeçalho com sombra ao rolar
+    const cab = document.getElementById('cabecalho');
+    window.addEventListener('scroll', () => cab.classList.toggle('rolando', window.scrollY > 30));
+
+    // Menu hambúrguer
+    const btn  = document.getElementById('hamburguer');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('aberto');
+      menu.classList.toggle('aberto');
+      btn.setAttribute('aria-expanded', menu.classList.contains('aberto'));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      btn.classList.remove('aberto'); menu.classList.remove('aberto');
+    }));
+
+    // Copiar mensagem ao clicar no card
+    const toast = document.getElementById('toast');
+    let timer;
+
+    function copiar(texto) {
+      navigator.clipboard.writeText(texto).then(() => {
+        clearTimeout(timer);
+        toast.classList.add('visivel');
+        timer = setTimeout(() => toast.classList.remove('visivel'), 2500);
+      });
+    }
+
+    document.querySelectorAll('.card-msg').forEach(card => {
+      // Clique no card inteiro
+      card.addEventListener('click', () => {
+        copiar(card.querySelector('.card-msg-texto').textContent.trim());
+      });
+      // Clique no botão (evita disparar 2x)
+      card.querySelector('button')?.addEventListener('click', e => {
+        e.stopPropagation();
+        copiar(card.querySelector('.card-msg-texto').textContent.trim());
+      });
+    });
+
+    // Filtros por categoria
+    document.querySelectorAll('.btn-filtro').forEach(botao => {
+      botao.addEventListener('click', () => {
+        document.querySelectorAll('.btn-filtro').forEach(b => b.classList.remove('ativo'));
+        botao.classList.add('ativo');
+
+        const filtro = botao.dataset.filtro;
+
+        document.querySelectorAll('.card-msg').forEach(card => {
+          const mostrar = filtro === 'todos' || card.dataset.cat === filtro;
+          card.style.display = mostrar ? '' : 'none';
+        });
+      });
+    });
+
+    // Revelar ao rolar
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } }),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+  </script>
+
+</body>
+</html>

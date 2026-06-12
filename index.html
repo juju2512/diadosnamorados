@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- index.html — Página Inicial -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dia dos Namorados ♥</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="container">
+      <nav class="cabecalho-inner">
+
+        <!-- Logo: clicável, leva para a página inicial -->
+        <a href="index.html" class="logo" aria-label="Início">
+          <span class="logo-coracao">♥</span>
+          Amor Eterno
+        </a>
+
+        <!-- Botão hambúrguer (só aparece no celular) -->
+        <button class="hamburguer" id="hamburguer" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <!-- Menu de navegação -->
+        <ul class="menu" id="menu">
+          <li><a href="index.html"     class="menu-link ativo">Início</a></li>
+          <li><a href="historia.html"  class="menu-link">História</a></li>
+          <li><a href="mensagens.html" class="menu-link">Mensagens</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- BANNER PRINCIPAL -->
+  <section class="banner">
+    <!-- Imagem de fundo -->
+    <div class="banner-bg"></div>
+    <!-- Camada escura para legibilidade -->
+    <div class="banner-overlay"></div>
+
+    <div class="banner-conteudo container">
+      <p class="banner-data">12 de junho</p>
+
+      <h1 class="banner-titulo">
+        Feliz Dia<br>dos Namorados
+      </h1>
+
+      <p class="banner-sub">
+        Para quem acredita que o amor merece ser celebrado todo dia.
+      </p>
+
+      <div class="btn-grupo">
+        <a href="mensagens.html" class="btn btn-cheio">Ver mensagens</a>
+        <a href="historia.html"  class="btn btn-vazio">A origem da data</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CARDS DE APRESENTAÇÃO -->
+  <!-- CSS Grid: 3 colunas no desktop, 2 no tablet, 1 no celular -->
+  <section class="secao secao-clara">
+    <div class="container">
+
+      <p class="label-secao centro">Explore</p>
+      <h2 class="titulo-secao centro">O que você encontra aqui</h2>
+
+      <div class="grade-cards">
+
+        <!-- Card 1 -->
+        <article class="card revelar">
+          <div class="card-foto">
+            <img
+              src="https://images.unsplash.com/photo-1548263594-a71ea65a8598?w=600&q=80"
+              alt="Rosas vermelhas"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-corpo">
+            <h3 class="card-titulo">A linguagem das flores</h3>
+            <p class="card-texto">
+              Cada rosa conta uma história. A vermelha diz "eu te amo" sem
+              precisar de nenhuma palavra.
+            </p>
+            <a href="historia.html" class="btn btn-pequeno">Saiba mais →</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card revelar">
+          <div class="card-foto">
+            <img
+              src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=600&q=80"
+              alt="Casal de mãos dadas ao pôr do sol"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-corpo">
+            <h3 class="card-titulo">Histórias de amor</h3>
+            <p class="card-texto">
+              Do século III até hoje, o amor atravessou fronteiras e tempos
+              para unir pessoas ao redor do mundo.
+            </p>
+            <a href="historia.html" class="btn btn-pequeno">Descobrir →</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card revelar">
+          <div class="card-foto">
+            <img
+              src="https://images.unsplash.com/photo-1501901609772-df0848060b33?w=600&q=80"
+              alt="Carta de amor"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-corpo">
+            <h3 class="card-titulo">Mensagens do coração</h3>
+            <p class="card-texto">
+              Quando faltam as palavras certas, explore nossa coleção de
+              frases para mandar para quem você ama.
+            </p>
+            <a href="mensagens.html" class="btn btn-pequeno">Ver mensagens →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CHAMADA PARA AÇÃO -->
+  <section class="cta">
+    <div class="container revelar">
+      <h2>"Amar é encontrar a si mesmo em outra pessoa."</h2>
+      <p>Neste Dia dos Namorados, que cada gesto valha mais que mil palavras.</p>
+      <a href="mensagens.html" class="btn btn-cheio">Explorar mensagens</a>
+    </div>
+  </section>
+
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <div>
+          <div class="rodape-marca">♥ Amor Eterno</div>
+          <p class="rodape-desc">
+            Um site feito com carinho para celebrar o Dia dos Namorados.
+            Trabalho final — Engenharia de Software, 1º semestre.
+          </p>
+        </div>
+        <div class="rodape-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="mensagens.html">Mensagens</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4>Sobre</h4>
+          <ul>
+            <li><span>Eng. de Software – 1º sem.</span></li>
+            <li><span>Imagens: Unsplash.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-baixo">
+        <span>© 2024 Amor Eterno · Feito com ♥</span>
+        <span>12 de Junho</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Sombra no cabeçalho ao rolar
+    const cab = document.getElementById('cabecalho');
+    window.addEventListener('scroll', () => {
+      cab.classList.toggle('rolando', window.scrollY > 30);
+    });
+
+    // Menu hambúrguer (celular)
+    const btn  = document.getElementById('hamburguer');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('aberto');
+      menu.classList.toggle('aberto');
+      btn.setAttribute('aria-expanded', menu.classList.contains('aberto'));
+    });
+    // Fecha o menu ao clicar em qualquer link
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      btn.classList.remove('aberto');
+      menu.classList.remove('aberto');
+    }));
+
+    // Revelar elementos ao rolar (Intersection Observer)
+    // Observa cada .revelar e adiciona .visivel quando entra na tela
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); }
+      }),
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+  </script>
+
+</body>
+</html>

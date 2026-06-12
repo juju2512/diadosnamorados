@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- historia.html — A origem do Dia dos Namorados -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>História ♥ Dia dos Namorados</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="container">
+      <nav class="cabecalho-inner">
+        <a href="index.html" class="logo" aria-label="Início">
+          <span class="logo-coracao">♥</span>
+          Amor Eterno
+        </a>
+        <button class="hamburguer" id="hamburguer" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html"     class="menu-link">Início</a></li>
+          <li><a href="historia.html"  class="menu-link ativo">História</a></li>
+          <li><a href="mensagens.html" class="menu-link">Mensagens</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- BANNER INTERNO -->
+  <section class="banner-interno">
+    <div class="container">
+      <p class="label-secao" style="color:rgba(255,255,255,.6);">Uma jornada pelo tempo</p>
+      <h1>A história do Dia dos Namorados</h1>
+      <p>Do século III até o Brasil moderno — como essa data chegou até nós</p>
+    </div>
+  </section>
+
+
+  <!-- INTRODUÇÃO com Flexbox: imagem + texto lado a lado -->
+  <section class="secao secao-clara">
+    <div class="container">
+      <!--
+        Flexbox: imagem à esquerda, texto à direita.
+        No celular vira coluna (via media query no CSS).
+      -->
+      <div style="display:flex; gap:48px; align-items:center; flex-wrap:wrap;">
+
+        <!-- Imagem -->
+        <div class="revelar" style="flex:1; min-width:240px; border-radius:12px; overflow:hidden;">
+          <img
+            src="carta de amor.jpg"
+            alt="Carta antiga de amor"
+            style="width:100%; height:320px; object-fit:cover; transition:transform .45s;"
+            onmouseover="this.style.transform='scale(1.03)'"
+            onmouseout="this.style.transform=''"
+          />
+        </div>
+
+        <!-- Texto -->
+        <div class="revelar" style="flex:1.2; min-width:240px;">
+          <p class="label-secao">A origem</p>
+          <h2 class="titulo-secao">Uma história de séculos</h2>
+          <p style="color:var(--texto-leve); line-height:1.8; margin-top:14px; margin-bottom:14px;">
+            O Dia dos Namorados existe em diferentes datas ao redor do mundo,
+            mas sua raiz vem de muito longe — do século III d.C., da Roma Antiga,
+            de um bispo que acreditava no amor acima de qualquer lei.
+          </p>
+          <p style="color:var(--texto-leve); line-height:1.8;">
+            No Brasil, celebramos no <strong style="color:var(--rosa);">12 de junho</strong>,
+            véspera do Dia de Santo Antônio — o santo casamenteiro — e a data ganhou
+            uma identidade completamente nossa.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- LINHA DO TEMPO -->
+  <!-- CSS Grid posicionamento para criar a linha central -->
+  <section class="secao secao-fundo">
+    <div class="container">
+
+      <p class="label-secao centro">Linha do tempo</p>
+      <h2 class="titulo-secao centro" style="margin-bottom:48px;">Do passado ao presente</h2>
+
+      <div class="timeline">
+
+        <!-- Item 1 -->
+        <div class="tl-item">
+          <div class="tl-ponto">🏛️</div>
+          <div class="tl-caixa revelar">
+            <p class="tl-ano">Séc. III d.C.</p>
+            <h3 class="tl-titulo">São Valentim e o Império Romano</h3>
+            <p class="tl-texto">
+              O imperador Cláudio II proibiu casamentos de jovens soldados,
+              achando que homens solteiros lutavam melhor. O bispo Valentim
+              desobedeceu e continuou celebrando casamentos em segredo.
+              Foi executado em 14 de fevereiro — e virou o mártir do amor.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="tl-item">
+          <div class="tl-ponto">📜</div>
+          <div class="tl-caixa revelar">
+            <p class="tl-ano">1382</p>
+            <h3 class="tl-titulo">Geoffrey Chaucer e a poesia medieval</h3>
+            <p class="tl-texto">
+              O poeta inglês foi um dos primeiros a ligar o 14 de fevereiro
+              ao romance em seu poema "Parlamento das Aves". A partir daí,
+              a tradição de enviar cartas de amor foi se espalhando pela Europa.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="tl-item">
+          <div class="tl-ponto">💌</div>
+          <div class="tl-caixa revelar">
+            <p class="tl-ano">Séc. XIX</p>
+            <h3 class="tl-titulo">Os cartões e a era industrial</h3>
+            <p class="tl-texto">
+              Com os serviços postais e a industrialização, cartões românticos
+              com rendas e flores passaram a ser enviados em massa. Esther Howland,
+              nos EUA, foi a primeira a produzi-los comercialmente.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="tl-item">
+          <div class="tl-ponto">🇧🇷</div>
+          <div class="tl-caixa revelar">
+            <p class="tl-ano">1949</p>
+            <h3 class="tl-titulo">O Dia dos Namorados chega ao Brasil</h3>
+            <p class="tl-texto">
+              O publicitário João Doria criou a data de 12 de junho no Brasil —
+              véspera do Dia de Santo Antônio, o padroeiro dos enamorados.
+              A data logo virou tradição nacional e continua sendo celebrada até hoje.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="tl-item">
+          <div class="tl-ponto">📱</div>
+          <div class="tl-caixa revelar">
+            <p class="tl-ano">Hoje</p>
+            <h3 class="tl-titulo">Amor na era digital</h3>
+            <p class="tl-texto">
+              Mensagens instantâneas, emojis de coração e redes sociais
+              transformaram como declaramos amor. Mas o sentimento é o mesmo
+              de sempre: a necessidade humana de se conectar e ser amado.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALERIA -->
+  <!-- CSS Grid com imagem principal maior (span 2) -->
+  <section class="secao secao-clara">
+    <div class="container">
+      <p class="label-secao centro">Galeria</p>
+      <h2 class="titulo-secao centro">Imagens que inspiram</h2>
+
+      <div class="galeria">
+        <div class="galeria-item revelar">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80" alt="Pétalas em forma de coração" />
+        </div>
+        <div class="galeria-item revelar">
+          <img src="https://images.unsplash.com/photo-1548263594-a71ea65a8598?w=500&q=80" alt="Rosas vermelhas" />
+        </div>
+        <div class="galeria-item revelar">
+          <img src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=500&q=80" alt="Casal ao pôr do sol" />
+        </div>
+        <div class="galeria-item revelar">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=500&q=80" alt="Flores e presentes" />
+        </div>
+        <div class="galeria-item revelar">
+          <img src="https://images.unsplash.com/photo-1501901609772-df0848060b33?w=500&q=80" alt="Carta de amor" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container revelar">
+      <h2>Agora que você conhece a história…</h2>
+      <p>Que tal expressar o que sente com uma das nossas mensagens?</p>
+      <a href="mensagens.html" class="btn btn-cheio">Ver mensagens românticas</a>
+    </div>
+  </section>
+
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <div>
+          <div class="rodape-marca">♥ Amor Eterno</div>
+          <p class="rodape-desc">
+            Um site feito com carinho para celebrar o Dia dos Namorados.
+            Trabalho final — Engenharia de Software, 1º semestre.
+          </p>
+        </div>
+        <div class="rodape-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="mensagens.html">Mensagens</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4>Sobre</h4>
+          <ul>
+            <li><span>Eng. de Software – 1º sem.</span></li>
+            <li><span>Imagens: Unsplash.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-baixo">
+        <span>© 2024 Amor Eterno · Feito com ♥</span>
+        <span>12 de Junho</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    const cab = document.getElementById('cabecalho');
+    window.addEventListener('scroll', () => cab.classList.toggle('rolando', window.scrollY > 30));
+
+    const btn  = document.getElementById('hamburguer');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('aberto');
+      menu.classList.toggle('aberto');
+      btn.setAttribute('aria-expanded', menu.classList.contains('aberto'));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      btn.classList.remove('aberto'); menu.classList.remove('aberto');
+    }));
+
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } }),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+  </script>
+
+</body>
+</html>
